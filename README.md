@@ -147,4 +147,4 @@ terminated. Screenshots documenting the running infrastructure are available in 
 ---
 
 *Built by Spencer Mukui - Cloud Infrastructure enthusiast based Kenya.*
-*AWS Cloud Practitioner | KCNA Certified*
+*KCNA Certified*
